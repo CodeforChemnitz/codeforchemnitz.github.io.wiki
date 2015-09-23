@@ -1,4 +1,4 @@
-### Coole Tools
+### Listen von coolen Tools
 
 * https://prism-break.org/en/all/
 * https://newrelic.com/devops/toolset
